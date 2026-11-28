@@ -1,8 +1,8 @@
 Version 4.42:
 * Units and Factions
     * Spurt is affected by illumination abilities
-    * 
+    * FL Blood Elf has new advancement for Pyronmancer
 * Balance
-    * Detailed notes can be found from forum or github or this addon files. Mostly ??.
+    * Detailed notes can be found from forum or github or this addon files. Mostly AoA, EE, BEEM, ME.
 * Other
-    * 
+    * First release to 1.20
